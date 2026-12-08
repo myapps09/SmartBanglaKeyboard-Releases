@@ -4,8 +4,8 @@
     "minSdk":  26,
     "signingCertSha256":  "dcf9f086175da1027e8cd1a96c4ddee614e70e65cf75c42d77a5fac4e1c7a25e",
     "apkUrl":  "https://github.com/myapps09/SmartBanglaKeyboard-Releases/releases/download/v2.3.0/Smart_Bangla_Keyboard_V2.3_Release_Signed.apk",
-    "apkSize":  46608540,
-    "sha256":  "532dada40a5031d8f0b44814ea2e94ca50b80c24fb10a52df0a8ef3f350a790d",
-    "releaseNotes":  "Smart Bangla Keyboard V2.3 Final Master Update: Compact Ridmik UI (no idle offline row, slim icon toolbar, DIP font-scaling protection), 14-Category Settings with Live Preview, AMOLED Pure Black \u0026 Custom Background Themes, Local GIF89a Keyboard, 9-Category Encrypted Clipboard \u0026 ZIP Backup/Restore, Folder Import, Split APK detection, and Verified HTTPS Auto Update.",
-    "publishedAt":  "2026-12-08T15:42:00Z"
+    "apkSize":  10724545,
+    "sha256":  "2020b8ccb9ebb163c309a145b63b5f6f0652c127328e5157bfde56eeaa95e1ee",
+    "releaseNotes":  "Smart Bangla Keyboard V2.3 Final Master Update (Optimized ARM R8 Build ~10.5 MB): Fast ColorOS/Android installation, Compact Ridmik UI, 14-Category Settings with Live Preview, AMOLED Pure Black \u0026 Custom Background Themes, Local GIF89a Keyboard, 9-Category Encrypted Clipboard \u0026 ZIP Backup/Restore, and Verified HTTPS Auto Update.",
+    "publishedAt":  "2026-12-08T16:58:00Z"
 }
