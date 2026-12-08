@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/myapps09/SmartBanglaKeyboard-Releases/releases/download/v2.3.0/Smart_Bangla_Keyboard_V2.3_Signed.apk",
-  "apkSize": 46592156,
-  "sha256": "47c435aac2efc0daab3e36f7914d684142aaca5d034a90e09eecd4d082e10bb6",
-  "releaseNotes": "Smart Bangla Keyboard V2.3 (Advanced Settings & Auto Update Edition): Ridmik-style categorized settings with live preview, bilingual BN/EN UI, GIF quality & data-saver controls, clipboard retention/auto-delete & ZIP backup/restore, and verified HTTPS auto-update.",
-  "publishedAt": "2026-12-08T14:16:00Z"
+    "versionCode":  5,
+    "versionName":  "2.3.0",
+    "apkUrl":  "https://github.com/myapps09/SmartBanglaKeyboard-Releases/releases/download/v2.3.0/Smart_Bangla_Keyboard_V2.3_Signed.apk",
+    "apkSize":  46592156,
+    "sha256":  "67e94f1d53694439d55003487519c1fbb2f2227f10086404c70ee3e7de970c77",
+    "releaseNotes":  "Smart Bangla Keyboard V2.3 (Advanced Settings \u0026 Auto Update Edition): Ridmik-style categorized settings with live preview, bilingual BN/EN UI, GIF quality \u0026 data-saver controls, clipboard retention/auto-delete \u0026 ZIP backup/restore, and verified HTTPS auto-update.",
+    "publishedAt":  "2026-12-08T14:20:00Z"
 }
